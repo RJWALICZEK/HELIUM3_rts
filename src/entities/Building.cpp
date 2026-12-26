@@ -1,5 +1,4 @@
 #include "Building.h"
-#include "Game.h"
 #include <cstdio>
 
 Building::Building(float x, float y, BuildingType type, Team team)

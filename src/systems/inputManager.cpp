@@ -1,5 +1,5 @@
 #include <cstdio>
-#include "inputManager.h"
+#include "InputManager.h"
 
 InputManager::InputManager(Camera& camera, EntityManager& entities, HUD& hud, World& world)
     : camera(camera), entities(entities), hud(hud), world(world) {

@@ -6,7 +6,7 @@ TARGET = helium3
 SRC_DIRS = src src/entities src/core src/systems src/ui
 
 # Foldery, w których szukamy plików nagłówkowych (.h)
-INCLUDE_DIRS = rc src/entities src/core src/systems src/ui
+INCLUDE_DIRS = src src/entities src/core src/systems src/ui
 
 SOURCES = $(wildcard $(addsuffix /*.cpp, $(SRC_DIRS)))
 OBJECTS = $(SOURCES:.cpp=.o)

@@ -31,7 +31,7 @@ public:
     float getY() const { return posY; }
     float getWidth() const { return width; }
     float getHeight() const { return height; }
-    bool getProductingStatus() const { return isProducing; }
+    bool getProducingStatus() const { return isProducing; }
     int getHP() const { return hp; }
     Team getTeam() const { return team; }
 
