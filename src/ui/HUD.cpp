@@ -34,7 +34,7 @@ void HUD::handleClick(int mouseX, int mouseY, Player& player, EntityManager& ent
         mouseY >= btnProduceWorker.y && mouseY <= btnProduceWorker.y + btnProduceWorker.h) {
 
         for (auto& building : entities.getBuildings()) {
-            if (building.isBase() && !building.getProductingStatus()) {
+            if (building.isBase() && !building.getProducingStatus()) {
                 if (player.spendResources(50)) {
                     printf("start production worker button clicked\n");
                     building.startProduction();
@@ -51,7 +51,7 @@ void HUD::handleClick(int mouseX, int mouseY, Player& player, EntityManager& ent
         mouseY >= btnProduceSoldier.y && mouseY <= btnProduceSoldier.y + btnProduceSoldier.h) {
 
         for (auto& building : entities.getBuildings()) {
-            if (building.isBarracks() && !building.getProductingStatus()) {
+            if (building.isBarracks() && !building.getProducingStatus()) {
                 if (player.spendResources(50)) {
                     printf("start produce soldier button clicked\n");
                     building.startProduction();

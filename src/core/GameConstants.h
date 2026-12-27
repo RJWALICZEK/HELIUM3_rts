@@ -7,7 +7,7 @@ constexpr int SCREEN_HEIGHT = 600;
 //*********WORLD CONSTANTS*******
 constexpr int WORLD_WIDTH = 2400;
 constexpr int WORLD_HEIGHT = 1800;
-constexpr int   TILE_SIZE = 32;
+constexpr int TILE_SIZE = 32;
 
 // ******************UNITS & BUILDINGS************
 constexpr float UNIT_SIZE = 28.0f;
